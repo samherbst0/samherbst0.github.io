@@ -1,0 +1,11 @@
+# Python 3.10 or newer
+pymongo>=4.6,<5
+dash>=2.14,<5
+dash-leaflet>=1.0,<2
+plotly>=5.18
+pandas>=2.0
+python-dotenv>=1.0
+
+# tests
+pytest>=8.0
+mongomock>=4.1
