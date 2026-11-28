@@ -1,0 +1,6 @@
+CSCI100,Introduction to Computer Science
+CSCI200,Data Structures,CSCI100,CSCI210
+CSCI210,Algorithms Lab,CSCI220
+CSCI220,Systems Seminar,CSCI200
+CSCI300,Capstone,CSCI220
+MATH201,Discrete Mathematics
