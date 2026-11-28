@@ -19,9 +19,9 @@ The portfolio takes three projects from earlier courses, reviews them, enhances 
 | Item | Status |
 |---|---|
 | Code review (video and written summary) | Published on the [Code Review page](https://samherbst0.github.io/code-review/) |
-| Enhancement One: Software Design and Engineering | Complete, to be published |
-| Enhancement Two: Algorithms and Data Structures | Complete, to be published |
-| Enhancement Three: Databases | Planned |
+| Enhancement One: Software Design and Engineering | Published on the [Enhancement One page](https://samherbst0.github.io/enhancement-one/) |
+| Enhancement Two: Algorithms and Data Structures | Published on the [Enhancement Two page](https://samherbst0.github.io/enhancement-two/) |
+| Enhancement Three: Databases | Published on the [Enhancement Three page](https://samherbst0.github.io/enhancement-three/) |
 | Professional self-assessment | Planned |
 
 ## Repository layout
@@ -30,13 +30,15 @@ The portfolio takes three projects from earlier courses, reviews them, enhances 
 |---|---|
 | `index.md` | Home page |
 | `code-review.md` | Code review page, with the video and a summary for each artifact |
+| `enhancement-one.md`, `enhancement-two.md`, `enhancement-three.md` | One page per enhancement, with its narrative |
+| `enhanced/` | The enhanced version of each artifact, each with its own README and tests |
 | `assets/video/` | The code review video (720p copy compressed for the web) |
 | `reference/` | The original, unenhanced version of each artifact, kept for before-and-after comparison |
 | `_config.yml` | Jekyll site settings (uses the `minima` theme) |
 
 ## Notes
 
-- The database password in the original CS-340 files is masked as `********`. Credentials will not be committed to this repository.
+- The database password in the original CS-340 files is masked as `********`. The enhanced version reads credentials from a git-ignored `.env` file; only `.env.example`, with placeholder values, is committed.
 - Some starter files came from the courses: the Android project template for CS-360 and the dashboard structure for CS-340. All other code is my own work.
 - Nothing from my employment is included in this portfolio.
 

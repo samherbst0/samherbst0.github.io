@@ -8,5 +8,11 @@ theme: minima
 header_pages:
   - index.md
   - code-review.md
+  - enhancement-one.md
+  - enhancement-two.md
+  - enhancement-three.md
+# The code folders are linked on GitHub, not built into the site.
 exclude:
   - README.md
+  - reference/
+  - enhanced/

@@ -1,6 +1,6 @@
 # Original artifacts
 
-These are the original versions of my three CS 499 artifacts, kept unchanged so reviewers can compare them with the enhanced versions.
+These are the original versions of my three CS 499 artifacts, kept unchanged so reviewers can compare them with the enhanced versions in [`../enhanced/`](../enhanced/).
 
 | Folder | Course | Notes |
 |---|---|---|
