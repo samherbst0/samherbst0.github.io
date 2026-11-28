@@ -6,13 +6,11 @@ permalink: /enhancement-two/
 
 **Enhancement Two: Algorithms and Data Structures**
 
-| | |
-|---|---|
-| Artifact | ABCU Course Planner, CS-300 |
-| Tools | C++17, CMake, Google Test |
-| Enhanced code | [enhanced/cs-300-course-planner](https://github.com/samherbst0/samherbst0.github.io/tree/main/enhanced/cs-300-course-planner) |
-| Original code | [reference/cs-300-course-planner](https://github.com/samherbst0/samherbst0.github.io/tree/main/reference/cs-300-course-planner) |
-| Submitted | Milestone Three, November 2026 |
+- **Artifact:** ABCU Course Planner, CS-300
+- **Tools:** C++17, CMake, Google Test
+- **Enhanced code:** [enhanced/cs-300-course-planner](https://github.com/samherbst0/samherbst0.github.io/tree/main/enhanced/cs-300-course-planner)
+- **Original code:** [reference/cs-300-course-planner](https://github.com/samherbst0/samherbst0.github.io/tree/main/reference/cs-300-course-planner)
+- **Submitted:** Milestone Three, November 2026
 
 The narrative below explains why I chose this artifact, how I enhanced it, which course outcomes it shows, and what I learned.
 

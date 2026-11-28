@@ -6,13 +6,11 @@ permalink: /enhancement-one/
 
 **Enhancement One: Software Design and Engineering**
 
-| | |
-|---|---|
-| Artifact | Weight Tracker Android app, CS-360 |
-| Tools | Java, SQLite, Android, JUnit |
-| Enhanced code | [enhanced/cs-360-weight-tracker](https://github.com/samherbst0/samherbst0.github.io/tree/main/enhanced/cs-360-weight-tracker) |
-| Original code | [reference/cs-360-weight-tracker](https://github.com/samherbst0/samherbst0.github.io/tree/main/reference/cs-360-weight-tracker) |
-| Submitted | Milestone Two, November 2026 |
+- **Artifact:** Weight Tracker Android app, CS-360
+- **Tools:** Java, SQLite, Android, JUnit
+- **Enhanced code:** [enhanced/cs-360-weight-tracker](https://github.com/samherbst0/samherbst0.github.io/tree/main/enhanced/cs-360-weight-tracker)
+- **Original code:** [reference/cs-360-weight-tracker](https://github.com/samherbst0/samherbst0.github.io/tree/main/reference/cs-360-weight-tracker)
+- **Submitted:** Milestone Two, November 2026
 
 The narrative below explains why I chose this artifact, how I enhanced it, which course outcomes it shows, and what I learned.
 

@@ -6,13 +6,11 @@ permalink: /enhancement-three/
 
 **Enhancement Three: Databases**
 
-| | |
-|---|---|
-| Artifact | Grazioso Salvare Animal Shelter Dashboard, CS-340 |
-| Tools | Python, MongoDB, PyMongo, Dash, pytest |
-| Enhanced code | [enhanced/cs-340-grazioso-salvare](https://github.com/samherbst0/samherbst0.github.io/tree/main/enhanced/cs-340-grazioso-salvare) |
-| Original code | [reference/cs-340-grazioso-salvare](https://github.com/samherbst0/samherbst0.github.io/tree/main/reference/cs-340-grazioso-salvare) |
-| Submitted | Milestone Four, November 2026 |
+- **Artifact:** Grazioso Salvare Animal Shelter Dashboard, CS-340
+- **Tools:** Python, MongoDB, PyMongo, Dash, pytest
+- **Enhanced code:** [enhanced/cs-340-grazioso-salvare](https://github.com/samherbst0/samherbst0.github.io/tree/main/enhanced/cs-340-grazioso-salvare)
+- **Original code:** [reference/cs-340-grazioso-salvare](https://github.com/samherbst0/samherbst0.github.io/tree/main/reference/cs-340-grazioso-salvare)
+- **Submitted:** Milestone Four, November 2026
 
 The narrative below explains why I chose this artifact, how I enhanced it, which course outcomes it shows, and what I learned.
 
