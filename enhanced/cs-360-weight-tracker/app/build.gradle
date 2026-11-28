@@ -1,0 +1,55 @@
+plugins {
+    alias(libs.plugins.android.application)
+}
+
+android {
+    namespace 'com.samherbst.weighttracker'
+    compileSdk {
+        version = release(36)
+    }
+
+    defaultConfig {
+        applicationId "com.samherbst.weighttracker"
+        minSdk 26   // API 26+: PBKDF2WithHmacSHA256, java.time, java.util.Base64
+        targetSdk 36
+        versionCode 2
+        versionName "2.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+
+dependencies {
+    // Core Android UI libraries. The original listed appcompat, material, and
+    // constraintlayout twice at different versions; Gradle silently used the newer one,
+    // so the duplicates were removed.
+    implementation libs.appcompat
+    implementation libs.material
+    implementation libs.activity
+    implementation libs.constraintlayout
+    implementation libs.recyclerview
+    implementation libs.cardview
+
+    // MVVM architecture components (ViewModel + LiveData)
+    implementation libs.lifecycle.viewmodel
+    implementation libs.lifecycle.livedata
+
+    // Local JVM unit tests (validators, password hasher, view models)
+    testImplementation libs.junit
+
+    // On-device tests (database migration)
+    androidTestImplementation libs.ext.junit
+    androidTestImplementation libs.test.core
+    androidTestImplementation libs.espresso.core
+}
