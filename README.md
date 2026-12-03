@@ -22,7 +22,7 @@ The portfolio takes three projects from earlier courses, reviews them, enhances 
 | Enhancement One: Software Design and Engineering | Published on the [Enhancement One page](https://samherbst0.github.io/enhancement-one/) |
 | Enhancement Two: Algorithms and Data Structures | Published on the [Enhancement Two page](https://samherbst0.github.io/enhancement-two/) |
 | Enhancement Three: Databases | Published on the [Enhancement Three page](https://samherbst0.github.io/enhancement-three/) |
-| Professional self-assessment | Planned |
+| Professional self-assessment | Published on the [Home page](https://samherbst0.github.io/) |
 
 ## Repository layout
 
