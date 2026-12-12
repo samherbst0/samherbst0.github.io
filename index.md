@@ -63,6 +63,18 @@ Each enhancement page includes its narrative, the course outcomes it meets, and 
 | Algorithms and Data Structures | ABCU Course Planner | CS-300: Data Structures and Algorithms | C++ |
 | Databases | Grazioso Salvare Animal Shelter Dashboard | CS-340: Client/Server Development | Python, MongoDB, Dash |
 
+## Program outcomes
+
+The Computer Science program defines five outcomes. The table below shows where this ePortfolio gives evidence for each one.
+
+| Outcome | Where it is shown |
+|---|---|
+| **1. Collaborative environments:** employ strategies for building collaborative environments that enable diverse audiences to support organizational decision-making | Original and enhanced code kept side by side for review; a README for each project that explains every change and how to run its tests; interfaces and fast tests in the Weight Tracker so a teammate can change it safely; my CS-250 Scrum team experience above |
+| **2. Professional communication:** design, develop, and deliver professional-quality oral, written, and visual communications adapted to specific audiences | The recorded [code review]({{ "/code-review/" | relative_url }}) for technical peers; a written narrative for each enhancement; before-and-after tables, the benchmark write-up, and the query-plan report for readers who want results at a glance |
+| **3. Algorithmic solutions and trade-offs:** design and evaluate computing solutions using algorithmic principles while managing design trade-offs | The AVL tree, topological sort, cycle detection, and union-find term planner in [Enhancement Two]({{ "/enhancement-two/" | relative_url }}), each analyzed with Big-O notation and measured against std::map and a hash table; the compound index in [Enhancement Three]({{ "/enhancement-three/" | relative_url }}), weighed against its storage and write cost |
+| **4. Well-founded techniques and tools:** use well-founded and innovative techniques, skills, and tools to deliver value | The MVVM architecture and database migration in [Enhancement One]({{ "/enhancement-one/" | relative_url }}); CMake, Google Test, and sanitizer builds in Enhancement Two; aggregation pipelines, schema validation, explain plans, and pytest in Enhancement Three; 271 automated tests in all |
+| **5. Security mindset:** anticipate adversarial exploits, mitigate design flaws, and protect data and resources | Salted PBKDF2 password hashing, constant-time comparison, and an ownership check on deletes in Enhancement One; untrusted-input hardening in Enhancement Two; secrets moved to environment variables, least-privilege database roles, NoSQL injection protection, and refusal of mass deletes in Enhancement Three |
+
 ## Code
 
 The original version of each artifact is in the [`reference/` folder](https://github.com/samherbst0/samherbst0.github.io/tree/main/reference), and the enhanced version is in the [`enhanced/` folder](https://github.com/samherbst0/samherbst0.github.io/tree/main/enhanced), so reviewers can compare them. Each enhanced project has its own README explaining the changes and how to run its tests. The database credentials in the original CS-340 files are masked, and the enhanced version reads them from environment variables.
